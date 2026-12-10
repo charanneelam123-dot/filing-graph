@@ -1,0 +1,3 @@
+title: Filing Graph
+theme: jekyll-theme-primer
+exclude: [".venv", "tests"]

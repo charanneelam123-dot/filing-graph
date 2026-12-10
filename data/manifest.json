@@ -1,0 +1,1802 @@
+[
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "end": "2020-09-26",
+    "year": 2020,
+    "accession": "0000320193-20-000096",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+    "sha256": "15fd546646d25a9dc24d7eeb39c9764e05901e99d70fbd759c338dbf20c2d056"
+  },
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "end": "2021-09-25",
+    "year": 2021,
+    "accession": "0000320193-21-000105",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+    "sha256": "fb6dbc86d11373fa9746a4e3a47bbc1c2570c86d4dfd6c2760e62771f7abcd89"
+  },
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "end": "2022-09-24",
+    "year": 2022,
+    "accession": "0000320193-22-000108",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+    "sha256": "f49ef36bcc6b503e35b1ce8065fb19418f5b748813f389684fd05f300dba562b"
+  },
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "end": "2023-09-30",
+    "year": 2023,
+    "accession": "0000320193-23-000106",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+    "sha256": "fa9e3fda4d2195c883ea8f1eda88d01680ac72e1849907a259c5f7b94bf88f5c"
+  },
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "end": "2024-09-28",
+    "year": 2024,
+    "accession": "0000320193-24-000123",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+    "sha256": "0c1837b4e8231790ba36659304d2d0d398f2684403fc29e7fd3dc1f5feabff42"
+  },
+  {
+    "ticker": "ADBE",
+    "company": "ADOBE INC.",
+    "end": "2020-11-27",
+    "year": 2020,
+    "accession": "0000796343-21-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634321000004/adbe-20201127.htm",
+    "sha256": "455aaaeb71068bea5401d813c5867a011f83c8a0d2ea3b029d1eaa93f34998aa"
+  },
+  {
+    "ticker": "ADBE",
+    "company": "ADOBE INC.",
+    "end": "2021-12-03",
+    "year": 2021,
+    "accession": "0000796343-22-000032",
+    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634322000032/adbe-20211203.htm",
+    "sha256": "0b7244c2f89c2e4077df4e54bb0f67c0d43c1af5cae8381579cb3c7c9395a231"
+  },
+  {
+    "ticker": "ADBE",
+    "company": "ADOBE INC.",
+    "end": "2022-12-02",
+    "year": 2022,
+    "accession": "0000796343-23-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/adbe-20221202.htm",
+    "sha256": "5d75153eaec6720656d0835e96d1296e39a0dafe3f44825a50621de244a5f874"
+  },
+  {
+    "ticker": "ADBE",
+    "company": "ADOBE INC.",
+    "end": "2023-12-01",
+    "year": 2023,
+    "accession": "0000796343-24-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/adbe-20231201.htm",
+    "sha256": "229ac47fa69a05825ff052b8f074629c16b2ca174d87d42d69f05af2657990f1"
+  },
+  {
+    "ticker": "ADBE",
+    "company": "ADOBE INC.",
+    "end": "2024-11-29",
+    "year": 2024,
+    "accession": "0000796343-25-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm",
+    "sha256": "a931641abc1e3691bdb0b4c4099d6990117e760cc9049ff6154488105f053ce7"
+  },
+  {
+    "ticker": "ADI",
+    "company": "ANALOG DEVICES INC",
+    "end": "2020-10-31",
+    "year": 2020,
+    "accession": "0000006281-20-000156",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628120000156/adi-20201031.htm",
+    "sha256": "f9931135e673180a86be103e170a336f406514a6bd217466cde4dcddeadd954f"
+  },
+  {
+    "ticker": "ADI",
+    "company": "ANALOG DEVICES INC",
+    "end": "2021-10-30",
+    "year": 2021,
+    "accession": "0000006281-21-000294",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628121000294/adi-20211030.htm",
+    "sha256": "70e329fe4a7a4d8b15b908132011a9da15b251ea7e5080577b0045ae54e237bb"
+  },
+  {
+    "ticker": "ADI",
+    "company": "ANALOG DEVICES INC",
+    "end": "2022-10-29",
+    "year": 2022,
+    "accession": "0000006281-22-000250",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628122000250/adi-20221029.htm",
+    "sha256": "af87dfe12a6b6c44a48b51a0b4434d1a3f87b5811a7604ff95fd35610f0c3ecb"
+  },
+  {
+    "ticker": "ADI",
+    "company": "ANALOG DEVICES INC",
+    "end": "2023-10-28",
+    "year": 2023,
+    "accession": "0000006281-23-000203",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628123000203/adi-20231028.htm",
+    "sha256": "bf86c02a3f0fa4667c6783590b0084c38494ac48e3434099bd22f48d8624971f"
+  },
+  {
+    "ticker": "ADI",
+    "company": "ANALOG DEVICES INC",
+    "end": "2024-11-02",
+    "year": 2024,
+    "accession": "0000006281-24-000204",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628124000204/adi-20241102.htm",
+    "sha256": "b5a49e15392ef1e3270b7f39945c6ecf3a840dfd00762821f1bec50eb7f05c5d"
+  },
+  {
+    "ticker": "AMAT",
+    "company": "APPLIED MATERIALS INC /DE",
+    "end": "2020-10-25",
+    "year": 2020,
+    "accession": "0000006951-20-000048",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695120000048/amat-20201025.htm",
+    "sha256": "01257d3220c315608223b763febbfe9bf50e6085871abd467546dfeb4bde4df2"
+  },
+  {
+    "ticker": "AMAT",
+    "company": "APPLIED MATERIALS INC /DE",
+    "end": "2021-10-31",
+    "year": 2021,
+    "accession": "0000006951-21-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695121000043/amat-20211031.htm",
+    "sha256": "13a3f88621aaa363b1c80092b6a2befedc10251926d6c506ead8868a87da156f"
+  },
+  {
+    "ticker": "AMAT",
+    "company": "APPLIED MATERIALS INC /DE",
+    "end": "2022-10-30",
+    "year": 2022,
+    "accession": "0000006951-22-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695122000043/amat-20221030.htm",
+    "sha256": "311b17f7180573678601961aa91a63c199cf888995376894674dbca82d137eaf"
+  },
+  {
+    "ticker": "AMAT",
+    "company": "APPLIED MATERIALS INC /DE",
+    "end": "2023-10-29",
+    "year": 2023,
+    "accession": "0000006951-23-000041",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm",
+    "sha256": "b10f51ff695ceac2d1d337a02c4a7f29bcc5c9bdad9d3ec08d547b57a1b0e9e7"
+  },
+  {
+    "ticker": "AMAT",
+    "company": "APPLIED MATERIALS INC /DE",
+    "end": "2024-10-27",
+    "year": 2024,
+    "accession": "0000006951-24-000044",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000044/amat-20241027.htm",
+    "sha256": "83a06d8b16de5372f10c4ba87c9d78b827508a321f436544d10024edff3c308d"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "end": "2020-12-26",
+    "year": 2020,
+    "accession": "0001628280-21-001185",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000162828021001185/amd-20201226.htm",
+    "sha256": "2ff90c09cbebf69a707b3cfb20a8d80edf97d89de216afe0ebb27e5d05586f86"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "end": "2021-12-25",
+    "year": 2021,
+    "accession": "0000002488-22-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm",
+    "sha256": "2e0cd69be6d022229f003c3e36353ded47bd3865e29e8c13468260233a5ae2b1"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000002488-23-000047",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm",
+    "sha256": "73af407051c345e0c5f419abaa72813631dea220455264bb8ce2473a284b43fd"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "end": "2023-12-30",
+    "year": 2023,
+    "accession": "0000002488-24-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+    "sha256": "950be6baeef1c365946f74fbb723c5018e5b8deb1bb4ee61f519e01d4d2b90d9"
+  },
+  {
+    "ticker": "AMD",
+    "company": "ADVANCED MICRO DEVICES INC",
+    "end": "2024-12-28",
+    "year": 2024,
+    "accession": "0000002488-25-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
+    "sha256": "e186acb78f9388da70c89638ec44cdfe3ffa76648165f5a98e7b37133e2a19b0"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001018724-21-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+    "sha256": "8aec08676f9431f2fc47bb844c640b393fba32b7fd3602d1f99e93605f111220"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0001018724-22-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+    "sha256": "7794937927428afc5302724c97c821887e580c067cfac553bd5cce8f9df6304f"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0001018724-23-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+    "sha256": "9eb228b811ecc84571f752d442d1ff622266baf07168c4a9b1571298ea675148"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0001018724-24-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+    "sha256": "3f9375c6cabcfca7ec38eaa217763c42032476c7cfe4dbd676253d8ca32a832d"
+  },
+  {
+    "ticker": "AMZN",
+    "company": "AMAZON COM INC",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0001018724-25-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+    "sha256": "beae3e176853c0c0b00681f137163843dbb9dc9e638ff6422cc0683924abb6ca"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0000018230-21-000063",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823021000063/cat-20201231.htm",
+    "sha256": "9931c5c248864c83fe5ae179245ce431866daa66fc496ca95b9efa6ad7b38923"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0000018230-22-000050",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823022000050/cat-20211231.htm",
+    "sha256": "658314e84d33fa62fd33de380ddbdade1bc780a6f96ed0db3810c44508d77917"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000018230-23-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823023000011/cat-20221231.htm",
+    "sha256": "c8296e6bcb60e04875ff1eb18ab7f57df74a6b70c362967ad4b5cd3091166769"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0000018230-24-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000009/cat-20231231.htm",
+    "sha256": "e9c34f39e2dbd4d9b6fbb9e29bdf9d220c8de453a1f2538715fa15339bf37fd4"
+  },
+  {
+    "ticker": "CAT",
+    "company": "CATERPILLAR INC",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0000018230-25-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000008/cat-20241231.htm",
+    "sha256": "c26f9491be9669acf1a22f77083ab2baea5249f5777ad777352f08b17c89e9c5"
+  },
+  {
+    "ticker": "CDNS",
+    "company": "CADENCE DESIGN SYSTEMS INC",
+    "end": "2021-01-02",
+    "year": 2020,
+    "accession": "0000813672-21-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367221000009/cdns-20210102.htm",
+    "sha256": "cfa72e1d4fb2d957a260aafddf5c2f730ec51f8f17b7f014cded7d9b640ff84d"
+  },
+  {
+    "ticker": "CDNS",
+    "company": "CADENCE DESIGN SYSTEMS INC",
+    "end": "2022-01-01",
+    "year": 2021,
+    "accession": "0000813672-22-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367222000012/cdns-20220101.htm",
+    "sha256": "b31c2793fa52890da7690cbfc646597d92c700e3874076f0b315faa8d8a7d391"
+  },
+  {
+    "ticker": "CDNS",
+    "company": "CADENCE DESIGN SYSTEMS INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000813672-23-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367223000011/cdns-20221231.htm",
+    "sha256": "772f556705e0275122c4c259e659e11c24e5ff64d32ec62f159ed40223bc543d"
+  },
+  {
+    "ticker": "CDNS",
+    "company": "CADENCE DESIGN SYSTEMS INC",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0000813672-24-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000034/cdns-20231231.htm",
+    "sha256": "d50b06c48e93d0f091cab105849ce85b43658c3cc926f4a1e205454ee038f830"
+  },
+  {
+    "ticker": "CDNS",
+    "company": "CADENCE DESIGN SYSTEMS INC",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0000813672-25-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000024/cdns-20241231.htm",
+    "sha256": "47cf6aaefba2af668ddd0fb41f54e7b2a44d8c48f012ebf928ed4f76d653648a"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "end": "2020-08-30",
+    "year": 2020,
+    "accession": "0000909832-20-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983220000017/cost-20200830.htm",
+    "sha256": "167b80cbdb998526b620a9772eef0aee3d821c1f76f0f059841c4bea7ef5a98a"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "end": "2021-08-29",
+    "year": 2021,
+    "accession": "0000909832-21-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/cost-20210829.htm",
+    "sha256": "97eff833dce045da27c4c15b506457107ea590b6bd0f0fc7db4eb240cad4fbc0"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "end": "2022-08-28",
+    "year": 2022,
+    "accession": "0000909832-22-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000021/cost-20220828.htm",
+    "sha256": "8d7679408dc52fd3e306ca669c3433b5281868e62f41bdb28848f58569089e30"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "end": "2023-09-03",
+    "year": 2023,
+    "accession": "0000909832-23-000042",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm",
+    "sha256": "a5d32f3513a28141b884bf1b1ce85f6b0e8917f28c3786c71a23fed7081047ec"
+  },
+  {
+    "ticker": "COST",
+    "company": "COSTCO WHOLESALE CORP /NEW",
+    "end": "2024-09-01",
+    "year": 2024,
+    "accession": "0000909832-24-000049",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+    "sha256": "612607b9dcae2a3aac8dc144f570abce1fd5c97b387df98e3c264bd4d4e1bbca"
+  },
+  {
+    "ticker": "CRM",
+    "company": "Salesforce, Inc.",
+    "end": "2020-01-31",
+    "year": 2020,
+    "accession": "0001108524-20-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852420000014/crm-20200131.htm",
+    "sha256": "e00d44979c6352bd42e82816e9c619eb74b0138cb8a9ab82b477944f3d1ff73e"
+  },
+  {
+    "ticker": "CRM",
+    "company": "Salesforce, Inc.",
+    "end": "2021-01-31",
+    "year": 2021,
+    "accession": "0001108524-22-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852422000008/crm-20210131.htm",
+    "sha256": "2ebca3314fd1556734b70bc42bfd1b7be83edcd2cd3cd961f4813e201d396c95"
+  },
+  {
+    "ticker": "CRM",
+    "company": "Salesforce, Inc.",
+    "end": "2022-01-31",
+    "year": 2022,
+    "accession": "0001108524-22-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852422000013/crm-20220131.htm",
+    "sha256": "b87c51e0ac95a69e464f492ec7c17b128348d318de5c6053e4bf63146f803ad1"
+  },
+  {
+    "ticker": "CRM",
+    "company": "Salesforce, Inc.",
+    "end": "2023-01-31",
+    "year": 2023,
+    "accession": "0001108524-23-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852423000011/crm-20230131.htm",
+    "sha256": "6e9c3b37a0195ecac60f689e3305e4a0f343ace74d962d891d61a7a86645d45d"
+  },
+  {
+    "ticker": "CRM",
+    "company": "Salesforce, Inc.",
+    "end": "2024-01-31",
+    "year": 2024,
+    "accession": "0001108524-24-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000005/crm-20240131.htm",
+    "sha256": "03b9b54c45a13f297100b28a583afc68126ca769ef3c5d5c2bb463676bc64b72"
+  },
+  {
+    "ticker": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "end": "2020-07-25",
+    "year": 2020,
+    "accession": "0000858877-20-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887720000010/csco-2020725x10k.htm",
+    "sha256": "5c1dfdd8ebb0a67a59d1d8765b32aa9295a2b6f6396b1e6b2ee84400d4017d1e"
+  },
+  {
+    "ticker": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "end": "2021-07-31",
+    "year": 2021,
+    "accession": "0000858877-21-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887721000013/csco-20210731.htm",
+    "sha256": "2666e0de942ca4a2b136a5e54fe33e60f05642791c7e32a4fcdc2b1253435a7f"
+  },
+  {
+    "ticker": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "end": "2022-07-30",
+    "year": 2022,
+    "accession": "0000858877-22-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887722000013/csco-20220730.htm",
+    "sha256": "caa3670610a95e7aef2955b9144c378de2e3a8fc17fe92dbf3beeb760d71d238"
+  },
+  {
+    "ticker": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "end": "2023-07-29",
+    "year": 2023,
+    "accession": "0000858877-23-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887723000023/csco-20230729.htm",
+    "sha256": "40743243f037d9578697f7ccbe6ea2ca4d08a6cb9e9fadbe474c100405e2eb08"
+  },
+  {
+    "ticker": "CSCO",
+    "company": "CISCO SYSTEMS, INC.",
+    "end": "2024-07-27",
+    "year": 2024,
+    "accession": "0000858877-24-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887724000017/csco-20240727.htm",
+    "sha256": "14411d74dba670e17ab1d48afb3b1258c8fbdd898aec3ff6395cca86caa33601"
+  },
+  {
+    "ticker": "DELL",
+    "company": "Dell Technologies Inc.",
+    "end": "2020-01-31",
+    "year": 2020,
+    "accession": "0001571996-20-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199620000017/delltechnologiesfy2010k.htm",
+    "sha256": "12ecc3a78eb9c673f2979a6f346590e7daef27a0191c2113a798147e84c6de81"
+  },
+  {
+    "ticker": "DELL",
+    "company": "Dell Technologies Inc.",
+    "end": "2021-01-29",
+    "year": 2021,
+    "accession": "0001571996-21-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199621000007/dell-20210129.htm",
+    "sha256": "ebf4843877e630bfe05bf198f85b54b67257f809d9a895800c9f0c61ce8145c2"
+  },
+  {
+    "ticker": "DELL",
+    "company": "Dell Technologies Inc.",
+    "end": "2022-01-28",
+    "year": 2022,
+    "accession": "0001571996-22-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199622000009/dell-20220128.htm",
+    "sha256": "832cc31d79046588287384890c1f34b4d77a3e36f672e69590293f933ed19736"
+  },
+  {
+    "ticker": "DELL",
+    "company": "Dell Technologies Inc.",
+    "end": "2023-02-03",
+    "year": 2023,
+    "accession": "0001571996-23-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199623000007/dell-20230203.htm",
+    "sha256": "7ec4e058fb55c4614b481ac1f4d5101b182bafaeecbf10d01a4b513d1a37e40a"
+  },
+  {
+    "ticker": "DELL",
+    "company": "Dell Technologies Inc.",
+    "end": "2024-02-02",
+    "year": 2024,
+    "accession": "0001571996-24-000036",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199624000036/dell-20240202.htm",
+    "sha256": "9e26f1321d11a169a933c8f7b08d0918d918195742d66c4274eaad50553eafd3"
+  },
+  {
+    "ticker": "DIS",
+    "company": "Walt Disney Co",
+    "end": "2020-10-03",
+    "year": 2020,
+    "accession": "0001744489-20-000197",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448920000197/dis-20201003.htm",
+    "sha256": "1560caab8485398c534ef004797622b1d4dc60b68207cdee50d0698310041aaa"
+  },
+  {
+    "ticker": "DIS",
+    "company": "Walt Disney Co",
+    "end": "2021-10-02",
+    "year": 2021,
+    "accession": "0001744489-21-000220",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm",
+    "sha256": "b2ee4162806deebcd352d0c207b28f6463e9d9854c5b208a55e1724575eb8d1a"
+  },
+  {
+    "ticker": "DIS",
+    "company": "Walt Disney Co",
+    "end": "2022-10-01",
+    "year": 2022,
+    "accession": "0001744489-22-000213",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm",
+    "sha256": "68261c8ad70e0e30d1beff093f4d03388777ec49835c39f690944f9c86d9d0fe"
+  },
+  {
+    "ticker": "DIS",
+    "company": "Walt Disney Co",
+    "end": "2023-09-30",
+    "year": 2023,
+    "accession": "0001744489-23-000216",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000216/dis-20230930.htm",
+    "sha256": "01038d6f98eddc674c96e1972a37397ebc908c32eba81e407b365528ab6c5ec5"
+  },
+  {
+    "ticker": "DIS",
+    "company": "Walt Disney Co",
+    "end": "2024-09-28",
+    "year": 2024,
+    "accession": "0001744489-24-000276",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm",
+    "sha256": "61cc0a822776ebe543c84228851aa0cba1d2fcdb22d369ad6d3063234cf05044"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001652044-21-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204421000010/goog-20201231.htm",
+    "sha256": "e855d3d74ebde34b1da7718c2ecaf7ff2f2dcf1b05eda22f0160a5a1250e9880"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0001652044-22-000019",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm",
+    "sha256": "e0ca64815635c5357e75712bd97aa20259b53d112a3079f8df6434be651e21be"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0001652044-23-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+    "sha256": "c35ad8ec975305628600e00f3db5f7b0b0dc56a3e3a9d1b694c01de6b5f779ad"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0001652044-24-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm",
+    "sha256": "afbc1a4d3202c749e366677bebc7bf94d8c01b347d9af8bba97896d1b3b1741a"
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc.",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0001652044-25-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm",
+    "sha256": "acfccfe0b98ee44850e170d38a2b72d48391db368d0f38a8d80037e8f479d59a"
+  },
+  {
+    "ticker": "HD",
+    "company": "HOME DEPOT, INC.",
+    "end": "2021-01-31",
+    "year": 2020,
+    "accession": "0000354950-21-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000089/hd-20210131.htm",
+    "sha256": "417eb3614950d826a38b0f31a95825b64d58214417f12030f91cfb84398f3283"
+  },
+  {
+    "ticker": "HD",
+    "company": "HOME DEPOT, INC.",
+    "end": "2022-01-30",
+    "year": 2021,
+    "accession": "0000354950-22-000070",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000070/hd-20220130.htm",
+    "sha256": "c0699508dfb118b56d83325c0867a8bcbc1fd2a642f8093debf297c51d82761b"
+  },
+  {
+    "ticker": "HD",
+    "company": "HOME DEPOT, INC.",
+    "end": "2023-01-29",
+    "year": 2022,
+    "accession": "0000354950-23-000059",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495023000059/hd-20230129.htm",
+    "sha256": "ccbc3ff1ba7375a10c07b547f4c8ddf0314b9c26fb5a2e4a72bcf52ebb615e37"
+  },
+  {
+    "ticker": "HD",
+    "company": "HOME DEPOT, INC.",
+    "end": "2024-01-28",
+    "year": 2023,
+    "accession": "0000354950-24-000062",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495024000062/hd-20240128.htm",
+    "sha256": "31958b668286a64f3b2c464bd9ac73cf663dd6247dd6900076110b5974513526"
+  },
+  {
+    "ticker": "HD",
+    "company": "HOME DEPOT, INC.",
+    "end": "2025-02-02",
+    "year": 2024,
+    "accession": "0000354950-25-000085",
+    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm",
+    "sha256": "1427fe14ec5e769233b349cb751869b9f9355f8e13a9972490903e89cd439c76"
+  },
+  {
+    "ticker": "HPQ",
+    "company": "HP INC",
+    "end": "2020-10-31",
+    "year": 2020,
+    "accession": "0000047217-20-000045",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721720000045/hpq-20201031.htm",
+    "sha256": "b1383ee76dafe50fb7bfbe4bc562ae017727e4f622a9e31076fb3b00381751c5"
+  },
+  {
+    "ticker": "HPQ",
+    "company": "HP INC",
+    "end": "2021-10-31",
+    "year": 2021,
+    "accession": "0000047217-21-000060",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721721000060/hpq-20211031.htm",
+    "sha256": "ceafe63f1d588d19e0dbf99865b3286e7356e61c30aa7f7a2eb79c916c4cce91"
+  },
+  {
+    "ticker": "HPQ",
+    "company": "HP INC",
+    "end": "2022-10-31",
+    "year": 2022,
+    "accession": "0000047217-22-000068",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721722000068/hpq-20221031.htm",
+    "sha256": "10a25803188cac0eb2d7388648fb3df0666b0af021ee8f9974eefc4bb308292d"
+  },
+  {
+    "ticker": "HPQ",
+    "company": "HP INC",
+    "end": "2023-10-31",
+    "year": 2023,
+    "accession": "0000047217-23-000100",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721723000100/hpq-20231031.htm",
+    "sha256": "24223593bff4ee1cb94cf19125281352e7ba0ae304ec8a073220d8db79c9aa22"
+  },
+  {
+    "ticker": "HPQ",
+    "company": "HP INC",
+    "end": "2024-10-31",
+    "year": 2024,
+    "accession": "0000047217-24-000080",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000080/hpq-20241031.htm",
+    "sha256": "4cba798a04038238c7b133a04ab5bb658358a7a33a7a4e21b8b030d6dd018e4f"
+  },
+  {
+    "ticker": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001558370-21-001489",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837021001489/ibm-20201231x10k.htm",
+    "sha256": "f9f999a0b48ae13ac796e4f3cb244f6bf5608e0674f530d5a6f3d6c431c3d9b5"
+  },
+  {
+    "ticker": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0001558370-22-001584",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022001584/ibm-20211231x10k.htm",
+    "sha256": "b5775ceaaafbea5036acb0c7b51bb6f19a89738e9764866ac085a7877021fd2a"
+  },
+  {
+    "ticker": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0001558370-23-002376",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837023002376/ibm-20221231x10k.htm",
+    "sha256": "48b2d376e0d46201a3fceb1cadb9793b15dcc9ed3525126e90d3459041ca0d7c"
+  },
+  {
+    "ticker": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0000051143-24-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114324000012/ibm-20231231.htm",
+    "sha256": "ac632fb8919c128ede421694652ea695260ee20b465e9520f375507887eb807b"
+  },
+  {
+    "ticker": "IBM",
+    "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0000051143-25-000015",
+    "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000015/ibm-20241231.htm",
+    "sha256": "a78d95fb09050881c8acaeeb2445b99794f4bb493288ad4661d427d94f4ca568"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "end": "2020-12-26",
+    "year": 2020,
+    "accession": "0000050863-21-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086321000010/intc-20201226.htm",
+    "sha256": "ae44279654bc63178d724d92fda7a48d73df2035eac64675b69164724280c9e5"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "end": "2021-12-25",
+    "year": 2021,
+    "accession": "0000050863-22-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000007/intc-20211225.htm",
+    "sha256": "0a341c916a7016791f1476cc4e6951ec4c3148801c9e9b039ecec809868eadfe"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000050863-23-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086323000006/intc-20221231.htm",
+    "sha256": "bf79f047ea2b43a0ac7f51d2fdae6f8ddcb75be5b49ff6671d78448f3b5b7baf"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "end": "2023-12-30",
+    "year": 2023,
+    "accession": "0000050863-24-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm",
+    "sha256": "122dba75b51fd23f2aa9fa6aca6f5ed10f9650c7d3e52cb699590247b482c29d"
+  },
+  {
+    "ticker": "INTC",
+    "company": "INTEL CORP",
+    "end": "2024-12-28",
+    "year": 2024,
+    "accession": "0000050863-25-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+    "sha256": "7087827124b774ce22c73fc5c4ca30d51e43ca09d1df9a6082a0156b78513e4c"
+  },
+  {
+    "ticker": "INTU",
+    "company": "INTUIT INC.",
+    "end": "2020-07-31",
+    "year": 2020,
+    "accession": "0000896878-20-000148",
+    "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000148/fy20q410-kdocument.htm",
+    "sha256": "a1f8f8b001a9ec03157f7c019b3718b8ef8703f54d95138eb582dfb9f0ef073e"
+  },
+  {
+    "ticker": "INTU",
+    "company": "INTUIT INC.",
+    "end": "2021-07-31",
+    "year": 2021,
+    "accession": "0000896878-21-000233",
+    "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000233/intu-20210731.htm",
+    "sha256": "48deece33261b4c5682febec7f1e7ce3c4767e0427584f65f054ac149ef74a9d"
+  },
+  {
+    "ticker": "INTU",
+    "company": "INTUIT INC.",
+    "end": "2022-07-31",
+    "year": 2022,
+    "accession": "0000896878-22-000028",
+    "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687822000028/intu-20220731.htm",
+    "sha256": "1d963202df010028a486ccca22d37276aa4e31ebc40ecc0d1dc49bb9242c3d5e"
+  },
+  {
+    "ticker": "INTU",
+    "company": "INTUIT INC.",
+    "end": "2023-07-31",
+    "year": 2023,
+    "accession": "0000896878-23-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687823000034/intu-20230731.htm",
+    "sha256": "08d96f8faae3714e83b5acf159d0a07f21d85e32720547e6d4f07c9b9ffd015a"
+  },
+  {
+    "ticker": "INTU",
+    "company": "INTUIT INC.",
+    "end": "2024-07-31",
+    "year": 2024,
+    "accession": "0000896878-24-000039",
+    "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000039/intu-20240731.htm",
+    "sha256": "985b7179c94be59852cf2e6fa84b45939c78e19dd3bdffd77b2d5f9ffeb94fa8"
+  },
+  {
+    "ticker": "KLAC",
+    "company": "KLA CORP",
+    "end": "2020-06-30",
+    "year": 2020,
+    "accession": "0000319201-20-000047",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920120000047/klac-20200630.htm",
+    "sha256": "6b8358c8ada9d395841e0fedd6bdbd1ba4d35702ac65a9b35225649bd15f4084"
+  },
+  {
+    "ticker": "KLAC",
+    "company": "KLA CORP",
+    "end": "2021-06-30",
+    "year": 2021,
+    "accession": "0000319201-21-000029",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920121000029/klac-20210630.htm",
+    "sha256": "90815ac3a6577c840f858e3e97f222bc943da25b0ad0f9b588ca96186b49d574"
+  },
+  {
+    "ticker": "KLAC",
+    "company": "KLA CORP",
+    "end": "2022-06-30",
+    "year": 2022,
+    "accession": "0000319201-22-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920122000023/klac-20220630.htm",
+    "sha256": "784dd6df18f53956f851f30ece71226039028081917e04cbdc2ffa592a6fff6f"
+  },
+  {
+    "ticker": "KLAC",
+    "company": "KLA CORP",
+    "end": "2023-06-30",
+    "year": 2023,
+    "accession": "0000319201-23-000031",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920123000031/klac-20230630.htm",
+    "sha256": "d2daf087047bb171ae82d58caeeb2f46390af827b1089360bab3d48d1d095f0a"
+  },
+  {
+    "ticker": "KLAC",
+    "company": "KLA CORP",
+    "end": "2024-06-30",
+    "year": 2024,
+    "accession": "0000319201-24-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920124000021/klac-20240630.htm",
+    "sha256": "b86c864ecbba7b730079909a3006441f8e545aed3033fe2f9677f120096b4956"
+  },
+  {
+    "ticker": "LOW",
+    "company": "LOWES COMPANIES INC",
+    "end": "2021-01-29",
+    "year": 2020,
+    "accession": "0000060667-21-000026",
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066721000026/low-20210129.htm",
+    "sha256": "0431d078270653499da783516a0456c76b08d01eefdb303feafaba787c54c42b"
+  },
+  {
+    "ticker": "LOW",
+    "company": "LOWES COMPANIES INC",
+    "end": "2022-01-28",
+    "year": 2021,
+    "accession": "0000060667-22-000038",
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066722000038/low-20220128.htm",
+    "sha256": "5bc751f2e67a7b217833d7e19cf64f696e72529945203cd3d9f468b9b436080f"
+  },
+  {
+    "ticker": "LOW",
+    "company": "LOWES COMPANIES INC",
+    "end": "2023-02-03",
+    "year": 2022,
+    "accession": "0000060667-23-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066723000034/low-20230203.htm",
+    "sha256": "37141bbfe01956de3b72864e3ae6e995a7d88a9408b4fcb2837c98590177136e"
+  },
+  {
+    "ticker": "LOW",
+    "company": "LOWES COMPANIES INC",
+    "end": "2024-02-02",
+    "year": 2023,
+    "accession": "0000060667-24-000033",
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066724000033/low-20240202.htm",
+    "sha256": "6e8a429494ca17c031787a1157391436448d6f9f3d29c3d6a5192b371a27f00f"
+  },
+  {
+    "ticker": "LOW",
+    "company": "LOWES COMPANIES INC",
+    "end": "2025-01-31",
+    "year": 2024,
+    "accession": "0000060667-25-000049",
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000049/low-20250131.htm",
+    "sha256": "77d373a75eb761a3d978c64e73a35493c997c41b57646e969d5513d475573062"
+  },
+  {
+    "ticker": "LRCX",
+    "company": "LAM RESEARCH CORP",
+    "end": "2020-06-28",
+    "year": 2020,
+    "accession": "0000707549-20-000138",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754920000138/lrcx10k2020document.htm",
+    "sha256": "2b8945cdf447dc3182cb2071a58e7f1506a182b08c7e9d2f0afefdcba3695be0"
+  },
+  {
+    "ticker": "LRCX",
+    "company": "LAM RESEARCH CORP",
+    "end": "2021-06-27",
+    "year": 2021,
+    "accession": "0000707549-21-000136",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754921000136/lrcx-20210627.htm",
+    "sha256": "67aae5e943c84af5f025a598d59f9ded742508d52953698e42a9079f153092b4"
+  },
+  {
+    "ticker": "LRCX",
+    "company": "LAM RESEARCH CORP",
+    "end": "2022-06-26",
+    "year": 2022,
+    "accession": "0000707549-22-000107",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754922000107/lrcx-20220626.htm",
+    "sha256": "fede3980784dd1f9f34a928343269a47c17516a35de7a581d8fc197195f8d4ca"
+  },
+  {
+    "ticker": "LRCX",
+    "company": "LAM RESEARCH CORP",
+    "end": "2023-06-25",
+    "year": 2023,
+    "accession": "0000707549-23-000102",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754923000102/lrcx-20230625.htm",
+    "sha256": "eaccd6a16691769d74f9b2f374bb253a538a1bd238c4b1ab914addfca0aa1834"
+  },
+  {
+    "ticker": "LRCX",
+    "company": "LAM RESEARCH CORP",
+    "end": "2024-06-30",
+    "year": 2024,
+    "accession": "0000707549-24-000106",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754924000106/lrcx-20240630.htm",
+    "sha256": "f9af115fff2a4cfcb81dd1290e01e38f1d5af190eb7f134140738c6f531c7550"
+  },
+  {
+    "ticker": "MCD",
+    "company": "MCDONALDS CORP",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0000063908-21-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm",
+    "sha256": "818c2d6b4196331c5e5ef051aad80e2d88c4c144e14fa525306ad0cbdafee4ec"
+  },
+  {
+    "ticker": "MCD",
+    "company": "MCDONALDS CORP",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0000063908-22-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm",
+    "sha256": "b503be53b78d7ace3f451b58ce9e148c71cbe83a12f72c52d93d94a6d9b637ca"
+  },
+  {
+    "ticker": "MCD",
+    "company": "MCDONALDS CORP",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000063908-23-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm",
+    "sha256": "852209afe6feaa58455619d4a4dc7aa1f279e4287b22507d4c51e15bd032c3c8"
+  },
+  {
+    "ticker": "MCD",
+    "company": "MCDONALDS CORP",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0000063908-24-000072",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd-20231231.htm",
+    "sha256": "7ccae525641b26425a131e2a37a3128efbde30c54f67e38dddf2398b13060e6d"
+  },
+  {
+    "ticker": "MCD",
+    "company": "MCDONALDS CORP",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0000063908-25-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm",
+    "sha256": "754b78c77f451c2f183bff86ef31938f5a55a235875171aaa9b1f6c33dfd3fed"
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001326801-21-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000014/fb-20201231.htm",
+    "sha256": "a0af1b2582d4f1abb6ca8235ecfa08a0c543c9da86458b26aee237614dc17e0f"
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0001326801-22-000018",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000018/fb-20211231.htm",
+    "sha256": "25854c47bfe37f4d5d2aad5166c12fe89a6d32a7457d00d6d7f7244e707a7c66"
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0001326801-23-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm",
+    "sha256": "2256077d10dcd66bf47cf4fc5c0fe760746b86aa04b93e0e80c1a96c8d56c9c5"
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0001326801-24-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm",
+    "sha256": "4e74cfbcbffc565bb474dc9b788d7869024e9f19cbd74e2a735b9b6fbedbb95b"
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms, Inc.",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0001326801-25-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm",
+    "sha256": "eb87a2869fce1014d5f696327fb18e9a4543b00615aef42a616e5af453364441"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "end": "2020-06-30",
+    "year": 2020,
+    "accession": "0001564590-20-034944",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
+    "sha256": "7779efc4c163f054734c30eb2fde0fd32865b4edd0f77a07b9f1fc9b974e5341"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "end": "2021-06-30",
+    "year": 2021,
+    "accession": "0001564590-21-039151",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+    "sha256": "7c2dcc084e511cc324c3b506bc989915635fcdb6f534bbc9b27f84e98ead3bf2"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "end": "2022-06-30",
+    "year": 2022,
+    "accession": "0001564590-22-026876",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+    "sha256": "5fd6cdad4762d13da2d8c116fd7713886c08f2b4627fac0f1b97817122142706"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "end": "2023-06-30",
+    "year": 2023,
+    "accession": "0000950170-23-035122",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+    "sha256": "4d4577e23440b71c8d663e93ddd35eade30a39b1a2db50ab9a8c2ceca867432d"
+  },
+  {
+    "ticker": "MSFT",
+    "company": "MICROSOFT CORP",
+    "end": "2024-06-30",
+    "year": 2024,
+    "accession": "0000950170-24-087843",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+    "sha256": "01b83cd7db262808d7678089cdc4c70d792d3fb665e2c63bcda885a420588727"
+  },
+  {
+    "ticker": "MU",
+    "company": "MICRON TECHNOLOGY INC",
+    "end": "2020-09-03",
+    "year": 2020,
+    "accession": "0000723125-20-000082",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312520000082/mu-20200903.htm",
+    "sha256": "5c8667ab6a10197571d3978d6dc842166a16c27cb907f4e8eff07b67401dc0b4"
+  },
+  {
+    "ticker": "MU",
+    "company": "MICRON TECHNOLOGY INC",
+    "end": "2021-09-02",
+    "year": 2021,
+    "accession": "0000723125-21-000065",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312521000065/mu-20210902.htm",
+    "sha256": "ed586a3c7054f6fd66b7ad3c62099e8e65f5b29d4d242b085029c3fc7c528d10"
+  },
+  {
+    "ticker": "MU",
+    "company": "MICRON TECHNOLOGY INC",
+    "end": "2022-09-01",
+    "year": 2022,
+    "accession": "0000723125-22-000048",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312522000048/mu-20220901.htm",
+    "sha256": "4cb6cfa38cd18658236bad516427ab19cf8a099d1352fb8183dd3c53b374228d"
+  },
+  {
+    "ticker": "MU",
+    "company": "MICRON TECHNOLOGY INC",
+    "end": "2023-08-31",
+    "year": 2023,
+    "accession": "0000723125-23-000054",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312523000054/mu-20230831.htm",
+    "sha256": "b4cad28e08a08f21b9ff4bf1c057f89275e2180bc14bf3f5f0ac8116e55d2c3f"
+  },
+  {
+    "ticker": "MU",
+    "company": "MICRON TECHNOLOGY INC",
+    "end": "2024-08-29",
+    "year": 2024,
+    "accession": "0000723125-24-000027",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000027/mu-20240829.htm",
+    "sha256": "3a70b094913801fdb19f362356d24c29e2cf66505ec37350338d5e1336b07a88"
+  },
+  {
+    "ticker": "NFLX",
+    "company": "NETFLIX INC",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001065280-21-000040",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000040/nflx-20201231.htm",
+    "sha256": "4b31656dc470c40e3e35c48a17885b9fea63bffa1494bb0329cff11d7685104c"
+  },
+  {
+    "ticker": "NFLX",
+    "company": "NETFLIX INC",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0001065280-22-000036",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528022000036/nflx-20211231.htm",
+    "sha256": "a4d402a58507ec066c148cc7d6266184af924c8f0fda47936bdbb393b14c734a"
+  },
+  {
+    "ticker": "NFLX",
+    "company": "NETFLIX INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0001065280-23-000035",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/nflx-20221231.htm",
+    "sha256": "236155ad48f3176390d0eb7cc8226043f6a5370a9a42502a1e6c7a374dc03c44"
+  },
+  {
+    "ticker": "NFLX",
+    "company": "NETFLIX INC",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0001065280-24-000030",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm",
+    "sha256": "b4ca60d155d951ec9a855b92c7cc71e2084b6e42049609405695d08bef2be752"
+  },
+  {
+    "ticker": "NFLX",
+    "company": "NETFLIX INC",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0001065280-25-000044",
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+    "sha256": "a501706c07587ac24d34ccd9339021550d64461a833bbafc34d62f53a5f5d680"
+  },
+  {
+    "ticker": "NKE",
+    "company": "NIKE, Inc.",
+    "end": "2020-05-31",
+    "year": 2020,
+    "accession": "0000320187-20-000047",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018720000047/nke-531202010k.htm",
+    "sha256": "445c964872510cab824796194e49d688fc7b27cc2621736f11c5322bd8eafcca"
+  },
+  {
+    "ticker": "NKE",
+    "company": "NIKE, Inc.",
+    "end": "2021-05-31",
+    "year": 2021,
+    "accession": "0000320187-21-000028",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018721000028/nke-20210531.htm",
+    "sha256": "554c707feb58a726fbd0da22d5f5023ee35842f9ceef76ce3bf7c960dd220f66"
+  },
+  {
+    "ticker": "NKE",
+    "company": "NIKE, Inc.",
+    "end": "2022-05-31",
+    "year": 2022,
+    "accession": "0000320187-22-000038",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018722000038/nke-20220531.htm",
+    "sha256": "ef944d323a77255b0b2b7cb7979b8042798da66b258b728d0588f385445aafa1"
+  },
+  {
+    "ticker": "NKE",
+    "company": "NIKE, Inc.",
+    "end": "2023-05-31",
+    "year": 2023,
+    "accession": "0000320187-23-000039",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018723000039/nke-20230531.htm",
+    "sha256": "a728400ebc5d5850b50f28dc9b3eabfb83905be732a775cd2863fa505f957a90"
+  },
+  {
+    "ticker": "NKE",
+    "company": "NIKE, Inc.",
+    "end": "2024-05-31",
+    "year": 2024,
+    "accession": "0000320187-24-000044",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm",
+    "sha256": "8656a5e31ed6bc5b3451c884e87c393d64855822807f27509d5da5f5df0fb389"
+  },
+  {
+    "ticker": "NOW",
+    "company": "ServiceNow, Inc.",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001373715-21-000061",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371521000061/now-20201231.htm",
+    "sha256": "d7e0a9fab2f3b70239da9b497245337d14d51f422e648c413a2bb8c5b5cc3415"
+  },
+  {
+    "ticker": "NOW",
+    "company": "ServiceNow, Inc.",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0001373715-22-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371522000024/now-20211231.htm",
+    "sha256": "b99bbdc63383013e49a06cca72ac5103421b734ecbb8e686058f9057d5c7a6dd"
+  },
+  {
+    "ticker": "NOW",
+    "company": "ServiceNow, Inc.",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0001373715-23-000035",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371523000035/now-20221231.htm",
+    "sha256": "cb1933e9ce780eb35918658ddfe806774abe9f397d98d52ba8b2a9eeb4dab498"
+  },
+  {
+    "ticker": "NOW",
+    "company": "ServiceNow, Inc.",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0001373715-24-000030",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000030/now-20231231.htm",
+    "sha256": "f0458e296bff4287cf3cbbca212839801fbc53e0c41f26b4b29cabb503219225"
+  },
+  {
+    "ticker": "NOW",
+    "company": "ServiceNow, Inc.",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0001373715-25-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000010/now-20241231.htm",
+    "sha256": "18bbcb8b36304ab7c072ff8b41e4e5611bd402dec0393882cab8357aae14ebe4"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "end": "2020-01-26",
+    "year": 2020,
+    "accession": "0001045810-20-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581020000010/nvda-2020x10k.htm",
+    "sha256": "f1ebc82890179af44529553d08a7183e895807239a66dccc0135773212314711"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "end": "2021-01-31",
+    "year": 2021,
+    "accession": "0001045810-21-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm",
+    "sha256": "6981d11e7008f975389d0e535979080c30c11eab9a10bb4677568fb09ae3bd0f"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "end": "2022-01-30",
+    "year": 2022,
+    "accession": "0001045810-22-000036",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm",
+    "sha256": "28ad061ccd5f8d063b57974c6aaaf8d875a5236c84e0dc36be25d628fc87ad9d"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "end": "2023-01-29",
+    "year": 2023,
+    "accession": "0001045810-23-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm",
+    "sha256": "6974eb88d674d96e8e4b17f3f186c931ac4a5afd3944f0aa3218aacde1e05ee8"
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA CORP",
+    "end": "2024-01-28",
+    "year": 2024,
+    "accession": "0001045810-24-000029",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+    "sha256": "7b411f1f1228f5a188e809658f6caa92c7335e73db6c11ea08da2182e3a61325"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "ORACLE CORP",
+    "end": "2020-05-31",
+    "year": 2020,
+    "accession": "0001564590-20-030125",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020030125/orcl-10k_20200531.htm",
+    "sha256": "141ac266ba4a35f6af4e05e4606063af0577d609e009bb4ee71eb5afeda0ae5a"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "ORACLE CORP",
+    "end": "2021-05-31",
+    "year": 2021,
+    "accession": "0001564590-21-033616",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021033616/orcl-10k_20210531.htm",
+    "sha256": "325f25243dd402b3e6ec10311c2e90e7b8a6a3a566113b7b9960b897accb3782"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "ORACLE CORP",
+    "end": "2022-05-31",
+    "year": 2022,
+    "accession": "0001564590-22-023675",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm",
+    "sha256": "42bd2952694e74cd7a516ed6807d24475f7912a3b881021b678082a6b1360f7e"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "ORACLE CORP",
+    "end": "2023-05-31",
+    "year": 2023,
+    "accession": "0000950170-23-028914",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm",
+    "sha256": "be591bfada3a02e0166b1b61d93ddf17762a80b915c397006547ddaf428692fc"
+  },
+  {
+    "ticker": "ORCL",
+    "company": "ORACLE CORP",
+    "end": "2024-05-31",
+    "year": 2024,
+    "accession": "0000950170-24-075605",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024075605/orcl-20240531.htm",
+    "sha256": "1fb318ce5f4c792485765511fe53b449732300d8aa58a3ffd81b77064934766a"
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks Inc",
+    "end": "2020-07-31",
+    "year": 2020,
+    "accession": "0001327567-20-000032",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756720000032/panw-20200731.htm",
+    "sha256": "74826e26a81d6d1c0f66e788e27b9a03681ab6d25776079de87b4591cbb2712a"
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks Inc",
+    "end": "2021-07-31",
+    "year": 2021,
+    "accession": "0001327567-21-000029",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756721000029/panw-20210731.htm",
+    "sha256": "d0145b857e0d18edab6ba2110b416b407e44fb023a3ba265657b72c267702371"
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks Inc",
+    "end": "2022-07-31",
+    "year": 2022,
+    "accession": "0001327567-22-000028",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756722000028/panw-20220731.htm",
+    "sha256": "95a91f8b250fecd62f6d04fb3209d91ae3cfe8a854d8f12677abbaf8415bce77"
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks Inc",
+    "end": "2023-07-31",
+    "year": 2023,
+    "accession": "0001327567-23-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756723000024/panw-20230731.htm",
+    "sha256": "e66fd3fd54963082f638a16be90b01f81b4aa3faac9c94be890dbc35fed51bc2"
+  },
+  {
+    "ticker": "PANW",
+    "company": "Palo Alto Networks Inc",
+    "end": "2024-07-31",
+    "year": 2024,
+    "accession": "0001327567-24-000029",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756724000029/panw-20240731.htm",
+    "sha256": "f3b7a9d026b0e3aea6ed4c477d2c25f2724a513ea04f1332e548731ebd8a8bd7"
+  },
+  {
+    "ticker": "PEP",
+    "company": "PEPSICO INC",
+    "end": "2020-12-26",
+    "year": 2020,
+    "accession": "0000077476-21-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747621000007/pep-20201226.htm",
+    "sha256": "f87cb717090d75ee3163cd251fee4c04141d913edbd5072abe34403cd25a9f3f"
+  },
+  {
+    "ticker": "PEP",
+    "company": "PEPSICO INC",
+    "end": "2021-12-25",
+    "year": 2021,
+    "accession": "0000077476-22-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747622000010/pep-20211225.htm",
+    "sha256": "a231b464c62d6dd5e10a22b83e62af11626b20a67f570666c3b50cff98ea8ef1"
+  },
+  {
+    "ticker": "PEP",
+    "company": "PEPSICO INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000077476-23-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747623000007/pep-20221231.htm",
+    "sha256": "e76d17a8a2f326ce737f06f21e8a5f69de510443e6eddedbbe3b2a12e73f3168"
+  },
+  {
+    "ticker": "PEP",
+    "company": "PEPSICO INC",
+    "end": "2023-12-30",
+    "year": 2023,
+    "accession": "0000077476-24-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747624000008/pep-20231230.htm",
+    "sha256": "d2cece346899a5761943149c40f73b5a0bc35a7fb2a3b988b866d3e2ce43e6de"
+  },
+  {
+    "ticker": "PEP",
+    "company": "PEPSICO INC",
+    "end": "2024-12-28",
+    "year": 2024,
+    "accession": "0000077476-25-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747625000007/pep-20241228.htm",
+    "sha256": "d7367b4c0efbcd7eb55605ce73ca324c04dbd61d4ecf9e6f4a290d9250ec9870"
+  },
+  {
+    "ticker": "QCOM",
+    "company": "QUALCOMM INC/DE",
+    "end": "2020-09-27",
+    "year": 2020,
+    "accession": "0001728949-20-000067",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000067/qcom-20200927.htm",
+    "sha256": "77abe784a67afcf4373f4b0b24d84d2089e1c0d73ba857079416256fb532571a"
+  },
+  {
+    "ticker": "QCOM",
+    "company": "QUALCOMM INC/DE",
+    "end": "2021-09-26",
+    "year": 2021,
+    "accession": "0001728949-21-000076",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000076/qcom-20210926.htm",
+    "sha256": "05f7854a5d451c25226f2e5f320e4fb16f4f388ebe6397ed5b73c1b5b43956f5"
+  },
+  {
+    "ticker": "QCOM",
+    "company": "QUALCOMM INC/DE",
+    "end": "2022-09-25",
+    "year": 2022,
+    "accession": "0000804328-22-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432822000021/qcom-20220925.htm",
+    "sha256": "516d5248717e3b633ca6ba997c8fa7743f931ec860a144927d987563aa9765ee"
+  },
+  {
+    "ticker": "QCOM",
+    "company": "QUALCOMM INC/DE",
+    "end": "2023-09-24",
+    "year": 2023,
+    "accession": "0000804328-23-000055",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432823000055/qcom-20230924.htm",
+    "sha256": "b45dcfb59b5b70208127b55ed0d6304438a4b90529b7ddaf16616f6527836e0d"
+  },
+  {
+    "ticker": "QCOM",
+    "company": "QUALCOMM INC/DE",
+    "end": "2024-09-29",
+    "year": 2024,
+    "accession": "0000804328-24-000075",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm",
+    "sha256": "31e05c15a46d678d758fcf0ba9f47cf36f2e86bc7be0b052e994aeee40c04df2"
+  },
+  {
+    "ticker": "SBUX",
+    "company": "STARBUCKS CORP",
+    "end": "2020-09-27",
+    "year": 2020,
+    "accession": "0000829224-20-000078",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922420000078/sbux-20200927.htm",
+    "sha256": "a8f3d95eb2b5f2da430d9ca5eba4f34b549ed02aa1134b1b385f6a196215b012"
+  },
+  {
+    "ticker": "SBUX",
+    "company": "STARBUCKS CORP",
+    "end": "2021-10-03",
+    "year": 2021,
+    "accession": "0000829224-21-000086",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922421000086/sbux-20211003.htm",
+    "sha256": "06e5b9e55807ac903574bfb89f476663dbab7d42391d043dd422d7bd0bce56d7"
+  },
+  {
+    "ticker": "SBUX",
+    "company": "STARBUCKS CORP",
+    "end": "2022-10-02",
+    "year": 2022,
+    "accession": "0000829224-22-000058",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922422000058/sbux-20221002.htm",
+    "sha256": "719ea453c1647b9a975fcc5e347d57909fec58cc14f640870a4acec582f049f6"
+  },
+  {
+    "ticker": "SBUX",
+    "company": "STARBUCKS CORP",
+    "end": "2023-10-01",
+    "year": 2023,
+    "accession": "0000829224-23-000058",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922423000058/sbux-20231001.htm",
+    "sha256": "cd7eb5fa6c94ebd27e0f405dbd04714122e01631c78762f3e01899b00ccf8ff1"
+  },
+  {
+    "ticker": "SBUX",
+    "company": "STARBUCKS CORP",
+    "end": "2024-09-29",
+    "year": 2024,
+    "accession": "0000829224-24-000057",
+    "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922424000057/sbux-20240929.htm",
+    "sha256": "faa8ca19b57ca14c3ee497b42c985c3d20c567acb4d42a59dc9a056f7982f376"
+  },
+  {
+    "ticker": "SNPS",
+    "company": "SYNOPSYS INC",
+    "end": "2020-10-31",
+    "year": 2020,
+    "accession": "0000883241-20-000015",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324120000015/snps10312010-k.htm",
+    "sha256": "7d3e6f18378566ac2b7709dff691065f7c2b9b2d82f1a369b063931fbdeb8432"
+  },
+  {
+    "ticker": "SNPS",
+    "company": "SYNOPSYS INC",
+    "end": "2021-10-31",
+    "year": 2021,
+    "accession": "0000883241-21-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324121000022/snps-20211031.htm",
+    "sha256": "d61ae14c02a5a4981cd465f965ccbad00686ca5b86cac11bc4871a85410f4758"
+  },
+  {
+    "ticker": "SNPS",
+    "company": "SYNOPSYS INC",
+    "end": "2022-10-31",
+    "year": 2022,
+    "accession": "0000883241-22-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324122000017/snps-20221031.htm",
+    "sha256": "b725838fbb731a0f513761968f7963d5108559ba286f3a8bc085968772ef9e6c"
+  },
+  {
+    "ticker": "SNPS",
+    "company": "SYNOPSYS INC",
+    "end": "2023-10-31",
+    "year": 2023,
+    "accession": "0000883241-23-000019",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324123000019/snps-20231031.htm",
+    "sha256": "dc7bcf6e1bd11c649f36bc1588ac0fb27029681cda51fc49cafc720e6a2ee53f"
+  },
+  {
+    "ticker": "SNPS",
+    "company": "SYNOPSYS INC",
+    "end": "2024-10-31",
+    "year": 2024,
+    "accession": "0000883241-24-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324124000024/snps-20241031.htm",
+    "sha256": "f10e18e9db416a4ca5e545e0bc8a95aa80a32f7e9b9a000082be75e4c5f796aa"
+  },
+  {
+    "ticker": "TGT",
+    "company": "TARGET CORP",
+    "end": "2021-01-30",
+    "year": 2020,
+    "accession": "0000027419-21-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741921000010/tgt-20210130.htm",
+    "sha256": "d1e5ffb7bfb102d245a71ff04ecd2c0865dad03a8fbec8fe9522e274ce9a6df6"
+  },
+  {
+    "ticker": "TGT",
+    "company": "TARGET CORP",
+    "end": "2022-01-29",
+    "year": 2021,
+    "accession": "0000027419-22-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741922000007/tgt-20220129.htm",
+    "sha256": "b5e565281a34593c0ec796be37f7c8cab57d4dbed47119b2e53b7cae713f081c"
+  },
+  {
+    "ticker": "TGT",
+    "company": "TARGET CORP",
+    "end": "2023-01-28",
+    "year": 2022,
+    "accession": "0000027419-23-000015",
+    "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741923000015/tgt-20230128.htm",
+    "sha256": "023ca3ddec097520e1b496d2615bd2bfa0ab2df720b74eabec08faa7a2e7d764"
+  },
+  {
+    "ticker": "TGT",
+    "company": "TARGET CORP",
+    "end": "2024-02-03",
+    "year": 2023,
+    "accession": "0000027419-24-000032",
+    "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741924000032/tgt-20240203.htm",
+    "sha256": "0990e5ecba02c161bb65913cd34939122ab69fab924f98661cc07cfeec96bd2c"
+  },
+  {
+    "ticker": "TGT",
+    "company": "TARGET CORP",
+    "end": "2025-02-01",
+    "year": 2024,
+    "accession": "0000027419-25-000018",
+    "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741925000018/tgt-20250201.htm",
+    "sha256": "9787b50df8e9197cdcb3bce14885f44d0deef1ef631300dfcd60937543df1f2a"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0001564590-21-004599",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+    "sha256": "c34e37af231523e868f6725fded73c8dcb9e096bbf0273f14440a951b4f46b5f"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0000950170-22-000796",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+    "sha256": "248d429330dafaf1d013346ae25883c0580e1474d47a2d995c036b36c2bfb6c8"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000950170-23-001409",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+    "sha256": "442b36f04b9a96c4add07999e938fbe9b275b1b05b7053526493349c54e798c7"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0001628280-24-002390",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+    "sha256": "a1486d4d398eb9f729a2bfd0a634b6cbad04b14f1cbec85fa78529044c4db711"
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0001628280-25-003063",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+    "sha256": "5923ab70d099ad9cc2dafb185161c063515904d17aee0d78e64b178c171176e1"
+  },
+  {
+    "ticker": "TXN",
+    "company": "TEXAS INSTRUMENTS INC",
+    "end": "2020-12-31",
+    "year": 2020,
+    "accession": "0000097476-21-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747621000006/txn-20201231.htm",
+    "sha256": "81ea23335cb50609698f9ac3f7854fe1f9559cf2c6284f94d5d87ea1fa6c2fad"
+  },
+  {
+    "ticker": "TXN",
+    "company": "TEXAS INSTRUMENTS INC",
+    "end": "2021-12-31",
+    "year": 2021,
+    "accession": "0000097476-22-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747622000009/txn-20211231.htm",
+    "sha256": "e38ae45016afd93da417801f4358c20770883b9964bc620756ae5bbffcc93877"
+  },
+  {
+    "ticker": "TXN",
+    "company": "TEXAS INSTRUMENTS INC",
+    "end": "2022-12-31",
+    "year": 2022,
+    "accession": "0000097476-23-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747623000007/txn-20221231.htm",
+    "sha256": "41bd6a9fc65ddcfdf878d1be963b08938b08f87ef1c296f4772d9663cf9d8681"
+  },
+  {
+    "ticker": "TXN",
+    "company": "TEXAS INSTRUMENTS INC",
+    "end": "2023-12-31",
+    "year": 2023,
+    "accession": "0000097476-24-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747624000007/txn-20231231.htm",
+    "sha256": "ebfaf7776493eec8a6ffd4bb56e9b3af9d4453e6bd7dc476f24111410ccaa1a5"
+  },
+  {
+    "ticker": "TXN",
+    "company": "TEXAS INSTRUMENTS INC",
+    "end": "2024-12-31",
+    "year": 2024,
+    "accession": "0000097476-25-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000007/txn-20241231.htm",
+    "sha256": "14c1b93dc6d4265acf7df0997093438ed914f07841da91103689d44830f9ff3b"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "end": "2020-01-31",
+    "year": 2020,
+    "accession": "0000104169-20-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416920000011/wmtform10-kx1312020.htm",
+    "sha256": "4b474eacb835675d51af92a293d3ed51daca808fc40884845432fafa0b7e57a2"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "end": "2021-01-31",
+    "year": 2021,
+    "accession": "0000104169-21-000033",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416921000033/wmt-20210131.htm",
+    "sha256": "d0fd28b9472c50ef7defe5019d08d990424be3b72228c719d45982815f2c4969"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "end": "2022-01-31",
+    "year": 2022,
+    "accession": "0000104169-22-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/wmt-20220131.htm",
+    "sha256": "9ca47b4577071d3d249939a847b33d7f07e5411f5727154d51717b7a57d1e6f3"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "end": "2023-01-31",
+    "year": 2023,
+    "accession": "0000104169-23-000020",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000020/wmt-20230131.htm",
+    "sha256": "9b89a4db229900f5ba24c6ca77effeee1a8a8d88a7213fbf7b83d37b8a051587"
+  },
+  {
+    "ticker": "WMT",
+    "company": "Walmart Inc.",
+    "end": "2024-01-31",
+    "year": 2024,
+    "accession": "0000104169-24-000056",
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm",
+    "sha256": "848b8e9d3e16c8ef439db274905f980d3027fc044aed9f1b39256bc8ec283967"
+  }
+]

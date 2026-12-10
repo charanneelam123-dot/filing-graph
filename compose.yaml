@@ -1,0 +1,12 @@
+services:
+  vllm:
+    image: vllm/vllm-openai:v0.9.2
+    gpus: all
+    ipc: host
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - model-cache:/root/.cache/huggingface
+    command: ["--model", "Qwen/Qwen2.5-1.5B-Instruct", "--max-model-len", "8192", "--dtype", "half"]
+volumes:
+  model-cache: {}
