@@ -202,6 +202,7 @@ def workflow(index):
         headers = {}
         if os.getenv(prefix + "_KEY"):
             headers["Authorization"] = "Bearer " + os.environ[prefix + "_KEY"]
+        usage = {}
         try:
             res = requests.post(
                 url + "/chat/completions",
@@ -218,17 +219,31 @@ def workflow(index):
             )
             res.raise_for_status()
             data = res.json()
+            if not isinstance(data, dict):
+                raise ValueError("Unexpected chat completion")
+            usage = data.get("usage") or {}
             parsed = json.loads(data["choices"][0]["message"]["content"])
-            return {"claims": parsed["claims"], "usage": data.get("usage", {})}
-        except (ValueError, KeyError, requests.RequestException) as e:
+            if not isinstance(parsed, dict) or not isinstance(
+                parsed.get("claims"), list
+            ):
+                raise ValueError("Expected a list of cited claims")
+            return {"claims": parsed["claims"], "usage": usage}
+        except (
+            ValueError,
+            KeyError,
+            IndexError,
+            TypeError,
+            requests.RequestException,
+        ) as e:
             return {
                 "claims": [],
-                "usage": locals().get("data", {}).get("usage", {}),
+                "usage": usage,
                 "error": type(e).__name__,
             }
 
     def verify(s):
-        allowed = {rows[i]["id"]: rows[i] for i in s["hits"]}
+        visible = s["hits"] if s["provider"] == "extractive" else s["hits"][:18]
+        allowed = {rows[i]["id"]: rows[i] for i in visible}
         result = []
         for c in s["claims"] if isinstance(s["claims"], list) else []:
             if (
