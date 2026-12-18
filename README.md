@@ -58,3 +58,8 @@ Run `python reproduce.py --compare-models --per-type 1` for a smoke test (nine r
 | results/ | Question bank, evidence keys, predictions and aggregates |
 
 The most important limitation is label construction. Risk tags and reference sets use the same small vocabulary. A graph win here supports explicit shared-risk retrieval, not broad superiority over a pretrained embedding system or human financial analysis.
+
+
+## License
+
+Original project code is available under the [MIT License](LICENSE). The license covers the project code. It does not grant rights to issuer-authored SEC filing text, including excerpts in the evidence, predictions and reports.
