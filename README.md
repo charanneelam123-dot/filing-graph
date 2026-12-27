@@ -8,6 +8,8 @@ Graph retrieval helped most when a question connected companies through a shared
 
 **[Read the measured results and inspect the citations](REPORT.md)**
 
+[Why I scored citations separately from answers](CITATIONS.md)
+
 ## Reproduce
 
 With Python 3.12 installed, run:
