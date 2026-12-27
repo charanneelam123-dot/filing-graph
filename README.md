@@ -2,6 +2,10 @@
 
 When does graph retrieval earn its keep on annual filings? A reproducible comparison on 200 SEC 10-Ks, 40 issuers, five fiscal years, and 300 source-linked questions.
 
+[![Fully supported answers for graph vs vector retrieval. Lookup 100% vs 100%, shared risk 100% vs 68%, change over time 55% vs 32%.](supported.svg)](REPORT.md)
+
+Graph retrieval helped most when a question connected companies through a shared risk. The graph and answer key use the same risk vocabulary, which favors the graph. Changes over time were harder for both methods. These figures measure retrieval and extractive answers.
+
 **[Read the measured results and inspect the citations](REPORT.md)**
 
 ## Reproduce
